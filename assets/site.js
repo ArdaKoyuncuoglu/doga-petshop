@@ -1,8 +1,8 @@
-/* Doğa Petshop & Pet Kuaförü — paylaşımlı davranışlar */
+/* Perla Pet Kuaförü — paylaşımlı davranışlar */
 (function () {
   "use strict";
 
-  var WHATSAPP = "905357967090"; // +90 535 796 70 90
+  var WHATSAPP = "905436896463"; // +90 535 796 70 90
 
   /* ---------- Mobil menü ---------- */
   function initMenu() {
@@ -97,7 +97,7 @@
       var mesaj = (data.get("mesaj") || "").toString().trim();
 
       var lines = [
-        "Merhaba Doğa Petshop 🐾, randevu talebim var:",
+        "Merhaba Perla Pet Kuaförü 🐾, randevu talebim var:",
         "",
         "👤 Ad Soyad: " + ad,
         "📞 Telefon: " + tel,
@@ -112,7 +112,7 @@
 
       if (note) {
         note.classList.remove("hidden");
-        note.textContent = "Talebiniz hazırlandı — WhatsApp penceresi açılıyor. Açılmazsa lütfen bize 0535 796 70 90 numarasından ulaşın.";
+        note.textContent = "Talebiniz hazırlandı — WhatsApp penceresi açılıyor. Açılmazsa lütfen bize 0543 689 64 63 numarasından ulaşın.";
       }
       window.open(url, "_blank", "noopener");
     });

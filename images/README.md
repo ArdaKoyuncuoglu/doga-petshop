@@ -1,4 +1,4 @@
-# 📸 Fotoğraf Rehberi — Doğa Petshop
+# 📸 Fotoğraf Rehberi — Perla Pet Kuaförü
 
 Kendi fotoğraflarınızı **bu klasöre** aşağıdaki **tam dosya adlarıyla** bırakın.
 Dosyayı bırakır bırakmaz site otomatik olarak sizin fotoğrafınızı kullanır —
@@ -16,8 +16,7 @@ demo görsel + sıcak degrade gösterilir, yani site hiçbir zaman "kırık" gö
 | `hero.jpg` | Ana sayfa büyük görsel | ~900×1200 (dikey 3:4) | Sevimli, net bir köpek/kedi portresi — sıcak/aydınlık |
 | `grooming-1.jpg` | Ana sayfa kuaför kolajı (sol) | ~600×760 (dikey) | Tıraş/yıkama anı |
 | `grooming-2.jpg` | Ana sayfa kuaför kolajı (sağ) | ~600×760 (dikey) | Bakım sonrası mutlu dost |
-| `vet.jpg` | Hizmetler → Veteriner | ~800×600 (yatay 4:3) | Sağlık kontrolü / sakin muayene |
-| `grooming.jpg` | Hizmetler → Pet Kuaför | ~800×600 (yatay 4:3) | Kuaför koltuğunda bakım |
+| `grooming.jpg` | Ana sayfa + Hizmetler → Pet Kuaför | ~800×600 (yatay 4:3) | Kuaför koltuğunda bakım |
 | `petshop.jpg` | Hizmetler → Petshop | ~800×600 (yatay 4:3) | Mama / ürün rafları |
 | `about.jpg` | Hakkımızda büyük görsel | ~800×600 (yatay 4:3) | Dükkân içi / ekip / dostlar |
 | `gallery-1.jpg` … `gallery-9.jpg` | Galeri sayfası (ilk 4'ü ana sayfada da) | kare veya dikey, min ~600px | Mutlu patiler, öncesi/sonrası kareleri |

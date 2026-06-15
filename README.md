@@ -1,7 +1,7 @@
-# 🐾 Doğa Petshop & Pet Kuaförü Şişli
+# 🐾 Perla Pet Kuaförü Kadıköy
 
-Şişli'nin merkezinde veteriner sağlık kontrolü, profesyonel pet kuaför ve petshop
-hizmeti veren **Doğa Petshop** için tasarlanmış çok sayfalı, statik web sitesi.
+Kadıköy Kozyatağı'nda profesyonel pet kuaförü ve petshop hizmeti veren
+**Perla Pet Kuaförü** için tasarlanmış çok sayfalı, statik web sitesi.
 
 Sıcak/editoryal tasarım dili · turuncu-krem-espresso palet + doğal adaçayı aksanı ·
 Fraunces (serif) + Inter (sans) tipografi · tamamen responsive ve erişilebilir.
@@ -10,13 +10,13 @@ Fraunces (serif) + Inter (sans) tipografi · tamamen responsive ve erişilebilir
 | Sayfa | Dosya |
 |------|-------|
 | Ana Sayfa | `index.html` |
-| Hizmetler (Veteriner · Kuaför · Petshop) | `hizmetler.html` |
+| Hizmetler (Pet Kuaför · Petshop) | `hizmetler.html` |
 | Hakkımızda | `hakkimizda.html` |
 | Galeri | `galeri.html` |
 | İletişim & Randevu | `iletisim.html` |
 
 ## Öne çıkanlar
-- **Çalışan randevu formu** → girilen bilgiler otomatik WhatsApp mesajına dönüşür (0535 796 70 90)
+- **Çalışan randevu formu** → girilen bilgiler otomatik WhatsApp mesajına dönüşür (0543 689 64 63)
 - Her sayfada telefon/WhatsApp CTA'ları + yüzen WhatsApp butonu
 - Gömülü Google Harita, gerçek adres ve çalışma saatleri
 - Kayan güven şeridi, el çizimi doodle'lar, scroll animasyonları
@@ -45,4 +45,4 @@ Klasörü olduğu gibi [Netlify](https://netlify.com) veya [Vercel](https://verc
 üzerine sürükle-bırak ile yayınlayabilirsiniz (build adımı yok).
 
 ---
-İletişim: Halide Edip Adıvar, Darülaceze Cd. No:23/1, 34382 Şişli/İstanbul · 0535 796 70 90
+İletişim: Kozyatağı, Şakacı Sk. 17-19/B, 34742 Kadıköy/İstanbul · 0543 689 64 63
