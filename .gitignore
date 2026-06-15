@@ -1,0 +1,19 @@
+# OS / sistem dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editör
+.vscode/
+.idea/
+*.swp
+
+# Loglar
+*.log
+
+# Geçici
+*.tmp
+
+# İlham/referans görselleri (depoya dahil değil)
+referans siteler/
